@@ -4,7 +4,7 @@
 
 <h1 align="center">Hey there 👋 I'm Suyash Patil</h1>
 
-<h3 align="center">Full Stack Developer | UI/UX Designer</h3>
+<h3 align="center">Full Stack Developer | UI/UX Designer | Graphic Designer</h3>
 
 ---
 
